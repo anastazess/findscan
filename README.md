@@ -26,16 +26,3 @@
 ## Требования
 
 - Python 3.8+
-
----
-
-## Установка
-
-Скопируйте файл `findscan.py` в нужную папку.
-
-Пример:
-
-```bash
-mkdir folder-indexer
-cd folder-indexer
-# положите сюда indexer.py
